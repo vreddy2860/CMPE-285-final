@@ -1,0 +1,12 @@
+node_modules/
+server/node_modules/
+client/node_modules/
+server/data/votes.db
+server/data/votes.db-wal
+server/data/votes.db-shm
+.DS_Store
+dist/
+client/dist/
+*.log
+.env
+.env.local
