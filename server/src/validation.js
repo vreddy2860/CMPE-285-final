@@ -35,9 +35,9 @@ export function validateVoteBody(body) {
     ok: errors.length === 0,
     errors,
     value: {
-      itemId: itemId?.trim(),
+      itemId: typeof itemId === 'string' ? itemId.trim() : undefined,
       choice,
-      sessionId: sessionId?.trim(),
+      sessionId: typeof sessionId === 'string' ? sessionId.trim() : undefined,
       decisionMs: decisionMs == null ? null : Math.round(Number(decisionMs)),
     },
   };
